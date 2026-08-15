@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090014">
+  <meta name="description" content="BTS Songs 2013–2026 — an ARMY fan-made playlist.">
+  <title>BTS • 2013—2026 • ARMY Playlist</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="bg-photo"></div>
+  <div class="vignette"></div>
+  <canvas id="galaxy"></canvas>
+
+  <header class="hero">
+    <div class="hero-logo" aria-label="BTS">
+      <span class="logo-mark"><i></i><i></i></span>
+      <span class="logo-text">BTS</span>
+    </div>
+    <div class="eyebrow">방탄소년단 · BEYOND THE SCENE</div>
+    <h1>2013 <span>→</span> 2026</h1>
+    <p>One playlist. Seven souls. Millions of ARMYs. <b>💜</b></p>
+    <div class="hero-line"></div>
+  </header>
+
+  <main class="page">
+    <section class="player glass">
+      <div class="record-wrap">
+        <div class="record-glow"></div>
+        <div class="album">
+          <img src="images/playlist.jpg" alt="BTS playlist artwork">
+          <div class="album-shine"></div>
+        </div>
+      </div>
+
+      <div class="player-main">
+        <div class="player-top">
+          <div>
+            <span class="label">NOW PLAYING</span>
+            <h2 id="songTitle">No More Dream</h2>
+            <p id="songMeta">2013 · 01 / 101</p>
+          </div>
+          <button class="icon-btn" id="shuffleBtn" title="Shuffle" aria-label="Shuffle">⤨</button>
+        </div>
+
+        <div class="progress-area">
+          <input id="progress" type="range" min="0" max="100" value="0" aria-label="Song progress">
+          <div class="time"><span id="currentTime">0:00</span><span id="duration">0:00</span></div>
+        </div>
+
+        <div class="controls">
+          <button class="control-btn" id="previous" aria-label="Previous song">⏮</button>
+          <button class="play-btn" id="play" aria-label="Play">▶</button>
+          <button class="control-btn" id="next" aria-label="Next song">⏭</button>
+        </div>
+
+        <div class="bottom-controls">
+          <span>🔊</span>
+          <input id="volume" type="range" min="0" max="1" step="0.01" value="0.8" aria-label="Volume">
+          <span class="autoplay">AUTO-NEXT <b>ON</b></span>
+        </div>
+      </div>
+    </section>
+
+    <section class="toolbar glass">
+      <div class="search-box">
+        <span>⌕</span>
+        <input id="search" type="search" placeholder="Search a BTS song…" autocomplete="off">
+        <kbd>⌘ K</kbd>
+      </div>
+      <div class="year-filters" id="yearFilters">
+        <button class="year-chip active" data-year="all">ALL</button>
+      </div>
+    </section>
+
+    <section class="playlist glass">
+      <div class="section-heading">
+        <div>
+          <span class="label">THE ARCHIVE</span>
+          <h2>BTS Songs <span>2013—2026</span></h2>
+        </div>
+        <span class="count" id="resultCount">101 songs</span>
+      </div>
+      <div id="playlist"></div>
+      <div class="empty" id="emptyState" hidden>No songs found. Try another search. 💜</div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-logo">BTS <span>×</span> ARMY</div>
+    <p>We purple you, today and always.</p>
+    <small>Fan-made website · Add only audio you are legally allowed to use.</small>
+  </footer>
+
+  <audio id="audio" preload="metadata"></audio>
+  <script src="script.js"></script>
+</body>
+</html>
